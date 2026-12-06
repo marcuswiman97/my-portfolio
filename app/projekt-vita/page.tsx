@@ -132,9 +132,10 @@ export default function ProjektVitaPage() {
               </p>
 
               <p>
-                Our interview contacts included an IKEA representative, the
-                CEO of APiC (Africa Power &amp; infra Consultant), and project
-                stakeholders. APiC works in the energy sector in Southern Africa.
+                Our interview contacts included representatives from IKEA and
+                APIC (Africa Power & Infra Consultant), as well as project
+                stakeholders. APIC works in the energy sector in Southern
+                Africa.
               </p>
             </div>
 

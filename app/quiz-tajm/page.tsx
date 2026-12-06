@@ -45,9 +45,8 @@ export default function QuizTajmPage() {
         </h2>
         <p>
           This started as group coursework at Chas Academy. I built the start
-          screen, category selection, and its HTML/CSS. My responsibility later
-          expanded to helping finish the question and result views with
-          substantial AI support.
+          screen, category selection, and its HTML/CSS. I later contributed to
+          the question and result views with AI-assisted development.
         </p>
       </section>
       <section className="max-w-[46rem]">
@@ -73,10 +72,11 @@ export default function QuizTajmPage() {
           What I learned
         </h2>
         <p>
-          This was my first experience of connecting JavaScript features into a
-          larger application and working with branches and pull requests. With
-          more time, I would work in smaller steps and write more of the
-          JavaScript myself, making sure I could explain and test each part.
+          This was my first experience connecting JavaScript features into a
+          larger application and collaborating through Git branches and pull
+          requests. I learned the importance of breaking functionality into
+          smaller steps, testing individual features, and understanding how
+          different parts of an application work together.
         </p>
       </section>
       {projectLinks.demo || projectLinks.github ? (

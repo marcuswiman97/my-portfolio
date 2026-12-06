@@ -180,7 +180,7 @@ export default function Home() {
             >
               <div>
                 <p className="text-sm font-medium text-[var(--accent-green)]">
-                  Freelance client work · Prototype in progress
+                  Freelance client work · Prototype
                 </p>
                 <h3
                   id="legalisering-title"
@@ -194,14 +194,14 @@ export default function Home() {
                   </Link>
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-muted">
-                  Alla Visum · Autumn 2026
+                  Alla Visum i Sverige AB · September–December 2026
                 </p>
               </div>
               <div>
                 <p className="text-base leading-7 text-ink-soft">
-                  Leading UX and product design for a document legalisation
-                  service, from research to an interactive frontend prototype
-                  covering five countries.
+                  Worked on the redesign of a document legalisation service,
+                  connecting UX research, product design and business logic
+                  through interactive frontend prototyping.
                 </p>
                 <p className="mt-3 text-sm leading-6 text-muted">
                   Goal: help customers order the right service online and reduce
@@ -211,7 +211,7 @@ export default function Home() {
                   href="/legalisering"
                   className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-[var(--accent-green)] underline underline-offset-4"
                 >
-                  View ongoing project
+                  View project
                   <span className="sr-only">: Legalisering.se</span>
                 </Link>
               </div>
@@ -335,6 +335,81 @@ export default function Home() {
               </dl>
             </div>
           </div>
+          <section
+            aria-labelledby="experience-title"
+            className="mx-auto mt-10 w-full max-w-[72rem] sm:mt-14"
+          >
+            <h2
+              id="experience-title"
+              className="text-[1.95rem] font-semibold leading-tight tracking-[-0.035em] text-foreground sm:text-[2.4rem]"
+            >
+              Work experience
+            </h2>
+            <ol className="mt-6">
+              <li className="grid gap-4 border-t border-[#2b3434] py-6 md:grid-cols-[0.85fr_1.4fr] md:gap-8 lg:gap-12">
+                <div>
+                  <p className="text-sm font-medium text-[var(--accent-green)]">
+                    <time dateTime="2026-09">September</time>–
+                    <time dateTime="2026-12">December 2026</time>
+                  </p>
+                  <h3 className="mt-2 text-xl font-semibold text-foreground">
+                    UX/Product Designer (Freelance)
+                  </h3>
+                  <p className="mt-2 text-base text-ink-soft">
+                    Alla Visum i Sverige AB
+                  </p>
+                  <p className="mt-1 text-sm leading-6 text-muted">
+                    Part-time · Legalisering.se
+                  </p>
+                </div>
+                <div className="min-w-0 text-base leading-7 text-ink-soft">
+                  <p>
+                    Worked on redesigning Legalisering.se to make complex
+                    document legalisation processes easier to understand and
+                    navigate. My work connected UX and product design with
+                    business logic and functional frontend prototypes.
+                  </p>
+                  <ul className="mt-3 list-disc space-y-2 pl-5">
+                    <li>
+                      UX research and stakeholder collaboration, information
+                      architecture and interaction design.
+                    </li>
+                    <li>
+                      Translating business rules into conditional ordering flows
+                      and guided self-service experiences.
+                    </li>
+                    <li>
+                      Building functional, code-based prototypes with
+                      accessibility and conversion in mind.
+                    </li>
+                  </ul>
+                  <p className="mt-4 text-sm leading-6 text-muted">
+                    <span className="font-medium text-foreground">Skills:</span>{" "}
+                    Product Design · UX/UI Design · UX Research · Interaction
+                    Design · Information Architecture · Frontend Prototyping ·
+                    Business Logic · Accessibility · Stakeholder Management
+                  </p>
+                </div>
+              </li>
+              <li className="grid gap-4 border-t border-[#2b3434] py-6 md:grid-cols-[0.85fr_1.4fr] md:gap-8 lg:gap-12">
+                <div>
+                  <p className="text-sm text-muted">2025–2026 · 6 months</p>
+                  <h3 className="mt-2 text-xl font-semibold text-foreground">
+                    UX / Product Designer
+                  </h3>
+                  <p className="mt-2 text-base text-ink-soft">Flowscape</p>
+                  <p className="mt-1 text-sm leading-6 text-muted">
+                    UX internship
+                  </p>
+                </div>
+                <p className="min-w-0 text-base leading-7 text-ink-soft">
+                  Redesigned parts of a workplace analytics experience, working
+                  with users, the UX designer and developers on dashboard
+                  structure, filters and design handoff.
+                </p>
+              </li>
+            </ol>
+          </section>
           <details className="group mx-auto mt-8 w-full max-w-[72rem] border-y border-[#2b3434]">
             <summary className="cursor-pointer py-5 text-lg font-medium text-foreground marker:text-[var(--accent-green)]">
               My approach to UX

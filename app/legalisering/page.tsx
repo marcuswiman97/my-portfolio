@@ -3,7 +3,7 @@ import { ProjectLayout } from "@/components/project-layout";
 
 const title = "Legalisering.se | Marcus Wiman";
 const description =
-  "An ongoing freelance UX and product design assignment for Legalisering.se / Alla Visum, including guided ordering and an interactive frontend prototype.";
+  "Freelance UX/product design for Legalisering.se at Alla Visum i Sverige AB, connecting research, business logic and interactive frontend prototyping.";
 export const metadata: Metadata = {
   title,
   description,
@@ -15,8 +15,8 @@ export default function LegaliseringPage() {
   return (
     <ProjectLayout
       title="Legalisering.se"
-      status="Ongoing freelance client work · Autumn 2026 · Prototype stage"
-      description="UX and product design for Legalisering.se / Alla Visum, helping customers understand document legalisation requirements and order the right service."
+      status="Freelance · Part-time · September–December 2026 · Prototype stage"
+      description="UX and product design for the redesign of Legalisering.se at Alla Visum i Sverige AB."
     >
       <section className="max-w-[46rem]">
         <h2 className="mb-3 text-2xl font-semibold tracking-[-0.025em] text-foreground">
@@ -24,8 +24,8 @@ export default function LegaliseringPage() {
         </h2>
         <p>
           Customers need to understand which service applies to their documents,
-          what it costs, and how to proceed. Uncertainty around those steps
-          creates a need for manual support.
+          what it costs, and how to proceed. The design challenge is to make
+          these decisions easier through a clearer digital customer journey.
         </p>
       </section>
       <section className="max-w-[46rem]">
@@ -33,41 +33,34 @@ export default function LegaliseringPage() {
           My role
         </h2>
         <p>
-          As Freelance UX/UI &amp; Product Designer, I lead the design work from
-          research, competitor analysis, and stakeholder interviews to customer
-          journeys, information architecture, and interaction design.
+          As UX/Product Designer (Freelance) at Alla Visum i Sverige AB, I
+          worked on UX research, stakeholder collaboration, information
+          architecture and interaction design.
         </p>
         <p className="mt-4">
-          I translate business rules into user flows and build interactive
-          prototypes with frontend code, working with the client and developers.
-          The design is mobile-first with accessibility in mind.
+          I translated complex business rules into conditional ordering flows
+          and guided self-service experiences, with a mobile-first approach and
+          accessibility in mind.
         </p>
       </section>
       <section className="max-w-[46rem]">
         <h2 className="mb-3 text-2xl font-semibold tracking-[-0.025em] text-foreground">
-          Current progress
+          Prototyping
         </h2>
         <p>
-          An interactive prototype covers five countries and different
-          legalisation scenarios, with service packages, price overviews, and
-          the steps required to order.
+          Through frontend prototyping, I built functional, code-based
+          prototypes to explore and refine the ordering experience with the
+          client and developers. These supported design decisions during the
+          assignment. The work presented here is a prototype.
         </p>
-        <ul className="mt-4 list-disc space-y-2 pl-5">
-          <li>
-            Guided ordering for customers who need help choosing a service.
-          </li>
-          <li>AI-assisted guidance as an alternative route.</li>
-          <li>Direct ordering for customers who know what they need.</li>
-        </ul>
       </section>
       <section className="max-w-[46rem]">
         <h2 className="mb-3 text-2xl font-semibold tracking-[-0.025em] text-foreground">
           Project goal
         </h2>
         <p>
-          Increase self-service, improve online conversion, and reduce
-          unnecessary customer support. These are project goals, rather than
-          measured results from a launched service.
+          The goals were to support self-service, improve online conversion and
+          reduce unnecessary manual support.
         </p>
       </section>
     </ProjectLayout>
